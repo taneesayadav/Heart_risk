@@ -1,0 +1,22 @@
+{
+ "columns_used": {
+  "label": "_MICHD",
+  "high_bp": "_RFHYPE6",
+  "high_cholesterol": "_RFCHOL3",
+  "bmi": "_BMI5",
+  "smoker": "SMOKE100",
+  "physically_active": "_TOTINDA",
+  "diabetes": "DIABETE4",
+  "general_health": "GENHLTH",
+  "eats_fruit_daily": "_FRTLT1A",
+  "eats_veg_daily": "_VEGLT1A",
+  "heavy_drinker": "_RFDRHV7",
+  "bad_mental_days": "MENTHLTH",
+  "bad_physical_days": "PHYSHLTH",
+  "difficulty_walking": "DIFFWALK",
+  "sex": "_SEX",
+  "age_code": "_AGEG5YR"
+ },
+ "rows_in_file": 438693,
+ "usable_rows": 279534
+}

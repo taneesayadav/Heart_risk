@@ -1,0 +1,41 @@
+{
+ "year": 2017,
+ "rows_in_file": 450016,
+ "rows_without_missing": 312316,
+ "columns_used": {
+  "label": "_MICHD",
+  "high_bp": "_RFHYPE5",
+  "high_cholesterol": "_RFCHOL1",
+  "bmi": "_BMI5",
+  "smoker": "SMOKE100",
+  "physically_active": "_TOTINDA",
+  "diabetes": "DIABETE3",
+  "general_health": "GENHLTH",
+  "eats_fruit_daily": "_FRTLT1A",
+  "eats_veg_daily": "_VEGLT1A",
+  "heavy_drinker": "_RFDRHV5",
+  "bad_mental_days": "MENTHLTH",
+  "bad_physical_days": "PHYSHLTH",
+  "difficulty_walking": "DIFFWALK",
+  "sex": "SEX",
+  "age_code": "_AGEG5YR"
+ },
+ "share_missing_per_feature": {
+  "label": 0.009,
+  "high_bp": 0.003,
+  "high_cholesterol": 0.115,
+  "bmi": 0.081,
+  "smoker": 0.041,
+  "physically_active": 0.076,
+  "diabetes": 0.002,
+  "general_health": 0.003,
+  "eats_fruit_daily": 0.087,
+  "eats_veg_daily": 0.105,
+  "heavy_drinker": 0.067,
+  "bad_mental_days": 0.016,
+  "bad_physical_days": 0.021,
+  "difficulty_walking": 0.035,
+  "sex": 0.001,
+  "age_code": 0.014
+ }
+}

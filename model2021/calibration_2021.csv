@@ -1,0 +1,6 @@
+model,version,Brier,ECE
+2015 model,raw,0.1646,0.253
+2015 model,prior-shift,0.0697,0.0113
+2021 model,raw,0.1646,0.2542
+2021 model,prior-shift,0.0693,0.0111
+constant base rate,-,0.0805,
