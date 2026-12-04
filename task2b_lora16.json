@@ -1,0 +1,1 @@
+{"key": "lora16", "base_precision": "16-bit", "trainable_params_M": 18.464768, "peak_gpu_GB": 3.978286592, "train_minutes": 24.154351766904195, "final_loss_last_log": 0.0}

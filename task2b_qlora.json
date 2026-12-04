@@ -1,0 +1,1 @@
+{"key": "qlora", "base_precision": "4-bit NF4", "trainable_params_M": 18.464768, "peak_gpu_GB": 3.103455744, "train_minutes": 30.197355584303537, "final_loss_last_log": 0.0}
