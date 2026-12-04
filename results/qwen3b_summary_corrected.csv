@@ -1,0 +1,6 @@
+,factor_recall,factor_recall,factor_precision,factor_precision,hallucinated_factors,hallucinated_factors,grounded_rec_rate,grounded_rec_rate
+,mean,std,mean,std,mean,std,mean,std
+setting,,,,,,,,
+base_llm,0.624,0.342,0.804,0.37,0.27,0.446,0.0,0.0
+rag_baseline,0.7,0.302,0.648,0.359,0.7,0.541,0.602,0.232
+rag_improved,0.69,0.3,0.79,0.366,0.35,0.575,0.683,0.307

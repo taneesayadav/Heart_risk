@@ -1,0 +1,11 @@
+metric,A,B,mean_A,mean_B,diff_B_minus_A,CI95_low,CI95_high,p_wilcoxon,p_bonferroni(x3),n
+factor_recall,base_llm,rag_baseline,0.6238,0.7,0.0762,0.0261,0.1306,0.0017,0.0051,100
+factor_recall,base_llm,rag_improved,0.6238,0.6897,0.0659,0.006,0.1263,0.0517,0.1551,100
+factor_recall,rag_baseline,rag_improved,0.7,0.6897,-0.0103,-0.0571,0.0383,0.2629,0.7887,100
+factor_precision,base_llm,rag_baseline,0.8037,0.6482,-0.1555,-0.2068,-0.1075,0.0,0.0,100
+factor_precision,base_llm,rag_improved,0.8037,0.7897,-0.014,-0.0608,0.0332,0.3444,1.0,100
+factor_precision,rag_baseline,rag_improved,0.6482,0.7897,0.1415,0.0938,0.1945,0.0,0.0,100
+hallucinated_factors,base_llm,rag_baseline,0.27,0.7,0.43,0.31,0.56,0.0,0.0,100
+hallucinated_factors,base_llm,rag_improved,0.27,0.35,0.08,-0.03,0.2,0.1907,0.5722,100
+hallucinated_factors,rag_baseline,rag_improved,0.7,0.35,-0.35,-0.49,-0.22,0.0,0.0,100
+grounded_rec_rate,rag_baseline,rag_improved,0.6021,0.6828,0.0807,0.0218,0.1361,0.0023,0.0068,100

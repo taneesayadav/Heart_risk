@@ -1,0 +1,4 @@
+setting,seconds,prompt_tokens,new_tokens
+base_llm,6.32,219.77,121.13
+rag_baseline,11.59,1716.63,215.1
+rag_improved,9.2,827.2,174.2

@@ -1,0 +1,5 @@
+setting,metric,mean_before,mean_after,diff,CI95_low,CI95_high,p_wilcoxon,n
+rag_improved,factor_recall,0.6897,0.2289,-0.4608,-0.5296,-0.3923,0.0,100
+rag_improved,factor_precision,0.7897,0.7633,-0.0263,-0.065,0.0128,0.1904,100
+rag_improved,hallucinated_factors,0.35,0.3,-0.05,-0.1,-0.01,0.0253,100
+rag_improved,grounded_rec_rate,0.6828,0.6828,0.0,0.0,0.0,,100
